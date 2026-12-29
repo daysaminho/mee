@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Mee, les logiciels de Daysam</title>
+<meta name="claude:search" content="Site vitrine des logiciels Mee : MeeTunes pour noter la musique, MeeTracks pour créer des sons, MeeCut pour monter des vidéos. En haut, une présentation qui tourne d'un logiciel à l'autre, avec leurs grands logos rose et violet sur fond noir. En dessous, les trois côte à côte, puis Mee, le lanceur qui les réunit sur PC.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Noter la musique, faire tes sons, monter tes vidéos. Trois logiciels simples et gratuits."><link rel="icon" href="fonts/icon.svg">
+<style>
+@font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800}@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900}
+:root{color-scheme:dark;--bg:#0b0b0f;--s:#15151c;--s2:#1e1e27;--ink:#f4f4f8;--mu:#b4b4c4;--ro:#ff2d87;--vi:#8b5cf6;--cl:#ff79fb}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Sora,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(28px,4vw,46px)}h3{font-size:22px}p{margin:0}a{color:inherit}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:6px;font:600 16px Sora,sans-serif;text-decoration:none;background:#d8186e;color:#fff;cursor:pointer}.b:hover{background:#f0247e}.b.n{background:var(--s2)}.b.n:hover{background:#2f2f3c}
+.a{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>.nav{display:flex;align-items:center;gap:26px;height:68px}.nav .m{display:flex;align-items:center;gap:11px;font:700 21px Unbounded;letter-spacing:-.03em;text-decoration:none;margin-right:auto}.nav .m img{height:23px}.nav a:not(.b,.m){text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}.nav a:not(.b,.m):hover{color:var(--cl)}.nav .b{min-height:44px;padding:0 18px}@media(max-width:620px){.nav a:not(.b,.m){display:none}}</style>
+<header class="w nav"><a class="m" href="#haut"><img src="img/mee.svg" alt="">mee</a><a href="#trois">Les logiciels</a><a href="#questions">Questions</a><a class="b n" href="#mee">Télécharger Mee</a></header>
+<style>
+.tour{position:relative}.piste{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.piste::-webkit-scrollbar{display:none}
+.pg{position:relative;flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;background:var(--s);height:clamp(560px,calc(100svh - 150px),760px)}
+.pg .w{position:relative;height:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center}
+.pg .fo{position:absolute;left:41%;top:50%;width:72vw;max-width:none;translate:0 -50%}
+.tx{display:grid;gap:18px;justify-items:start}.pg h1,.pg h2{font-size:clamp(34px,4vw,60px)}.tx p{font-size:19px;max-width:26em}.tx .no{display:flex;align-items:center;gap:12px;font:700 20px Unbounded;letter-spacing:-.03em}.no img{height:26px;width:auto}
+.ec{position:relative}.ec img{width:clamp(600px,54vw,860px);max-width:none;border-radius:12px;box-shadow:0 0 0 7px var(--bg),0 40px 80px -20px #000}
+.pg .tx{position:relative;z-index:1}
+.cmd{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:4px;background:var(--bg);padding-top:4px}
+.cmd button{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;height:74px;border:0;background:var(--s);color:var(--mu);font:700 clamp(13px,1.7vw,18px) Unbounded;letter-spacing:-.03em;cursor:pointer;overflow:hidden}.cmd button:hover{background:var(--s2);color:var(--ink)}.cmd button img{height:25px}.cmd [aria-current=true]{background:var(--s2);color:var(--ink)}
+.cmd i{position:absolute;left:0;top:0;height:4px;width:0;background:var(--ro)}.cmd [aria-current=true] i{width:100%}.joue .cmd [aria-current=true] i{animation:av 6.5s linear}@keyframes av{from{width:0}}
+.cmd .p{width:74px}.cmd svg{width:20px;fill:currentColor}.cmd .p .j{display:none}.pause .cmd .p .j{display:block}.pause .cmd .p .s{display:none}
+@media(max-width:860px){.pg{height:auto}.pg .w{height:640px;grid-template:auto minmax(0,1fr)/minmax(0,1fr);gap:28px;align-items:start;padding-top:36px}.pg .fo{top:auto;bottom:-6%;translate:0;width:150%;left:0}.tx p{font-size:17px}.ec img{width:640px}.cmd button{flex-direction:column;gap:6px;height:70px}.cmd button img{height:19px}.cmd .p{width:48px}}
+</style>
+<section class="tour" id="haut" aria-roledescription="carrousel" aria-label="Présentation des logiciels">
+<div class="piste" id="piste" tabindex="0">
+<article class="pg" aria-label="MeeTunes"><img class="fo" src="img/meetunes.svg" alt=""><div class="w"><div class="tx"><span class="no"><img src="img/meetunes.svg" alt="">MeeTunes</span><h1>Note la musique que tu écoutes</h1><p>Donne ton avis sur un album, débats et vois ce que tes amis écoutent.</p><a class="b" href="https://meetunes.vercel.app">Ouvrir MeeTunes</a></div><div class="ec"><img src="img/meetunes.webp" width="1400" height="875" alt="MeeTunes : le fil avec les critiques d'albums"></div></div></article>
+<article class="pg" aria-label="MeeTracks"><img class="fo" src="img/meetracks.svg" alt=""><div class="w"><div class="tx"><span class="no"><img src="img/meetracks.svg" alt="">MeeTracks</span><h2>Fais tes propres sons</h2><p>Enregistre ta voix sur une instru, ou crée la tienne. Sans compte.</p><a class="b" href="https://meetracks.vercel.app">Ouvrir MeeTracks</a></div><div class="ec"><img src="img/meetracks.webp" width="1400" height="875" alt="MeeTracks : les pistes de batterie, basse, accords et mélodie"></div></div></article>
+<article class="pg" aria-label="MeeCut"><img class="fo" src="img/meecut.svg" alt=""><div class="w"><div class="tx"><span class="no"><img src="img/meecut.svg" alt="">MeeCut</span><h2>Monte ta première vidéo</h2><p>Filme ton écran et ta tête. MeeCut coupe les blancs, zoome et écrit les sous-titres.</p><a class="b" href="https://github.com/daysaminho/meecut/releases/latest/download/Installer-MeeCut.exe">Télécharger pour Windows</a></div><div class="ec"><img src="img/meecut.webp" width="1400" height="862" alt="MeeCut : une vidéo avec un sticker, des sous-titres et ses morceaux"></div></div></article>
+</div>
+<div class="cmd" id="cmd"><button type="button"><i></i><img src="img/meetunes.svg" alt="">MeeTunes</button><button type="button"><i></i><img src="img/meetracks.svg" alt="">MeeTracks</button><button type="button"><i></i><img src="img/meecut.svg" alt="">MeeCut</button><button class="p" type="button" id="pause" aria-label="Arrêter le défilement"><svg class="s" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg><svg class="j" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1.500v17L18 10z"/></svg></button></div>
+</section>
+<main>
+<style>.tr{padding-block:92px 100px}.tr h2+p{color:var(--mu);margin:14px 0 36px;max-width:56ch}.li{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.ca{display:flex;flex-direction:column;background:var(--s);border-radius:8px;overflow:hidden}.vu{position:relative;height:300px;overflow:hidden}.vu img{position:absolute;max-width:none}.vu .g{width:118%;left:-9%;top:12%}.vu .t{width:52%;left:24%;top:40px;border-radius:20px;box-shadow:0 0 0 6px var(--bg)}.vu .o{width:165%;left:12%;top:52px;border-radius:8px;box-shadow:0 0 0 6px var(--bg)}
+.co{padding:26px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}.co ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:var(--mu);font-size:16px;line-height:1.45}.co li{padding-left:22px;position:relative}.co li::before{content:"";position:absolute;left:0;top:.45em;width:9px;height:9px;border-radius:2px;background:var(--ro)}.co li:nth-child(2)::before{background:var(--cl)}.co li:nth-child(3)::before{background:var(--vi)}.co small{font-size:15px;color:var(--ink);font-weight:600}.co .b{margin-top:auto;justify-content:center}
+@media(max-width:940px){.li{grid-template-columns:minmax(0,1fr)}.vu{height:270px}.vu .g{width:92%;left:4%;top:4%}.vu .t{width:210px;left:calc(50% - 105px)}.vu .o{width:130%}.co .b{margin-top:6px}}</style>
+<section class="tr w" id="trois"><h2>Les trois logiciels</h2><p>Tu peux en utiliser un seul, ou passer de l'un à l'autre : un son fait dans MeeTracks se pose sur ta vidéo dans MeeCut.</p>
+<div class="li">
+<article class="ca"><div class="vu"><img class="g" src="img/meetunes.svg" alt=""><img class="t" src="img/meetunes-fil.webp" width="600" height="1298" alt="MeeTunes sur téléphone" loading="lazy"></div><div class="co"><h3>MeeTunes</h3><small>Téléphone et ordinateur</small><ul><li>Une note, ton avis, et le détail si tu veux : prod, textes, cover.</li><li>Un débat chaque jour. Tu choisis ton camp.</li><li>Des groupes, des tierlists et des duels entre amis.</li></ul><a class="b" href="https://meetunes.vercel.app">Ouvrir MeeTunes</a></div></article>
+<article class="ca"><div class="vu"><img class="g" src="img/meetracks.svg" alt=""><img class="t" src="img/meetracks-pistes.webp" width="600" height="1298" alt="MeeTracks sur téléphone" loading="lazy"></div><div class="co"><h3>MeeTracks</h3><small>Navigateur ou Windows</small><ul><li>Ta voix avec autotune, vocodeur et réverb.</li><li>Trap, Drill, Afro ou R&amp;B : une base se crée, tu changes ce que tu veux.</li><li>Ton son en MP3 ou en WAV.</li></ul><a class="b" href="https://meetracks.vercel.app">Ouvrir MeeTracks</a></div></article>
+<article class="ca"><div class="vu"><img class="g" src="img/meecut.svg" alt=""><img class="o" src="img/meecut.webp" width="1400" height="862" alt="MeeCut sur ordinateur" loading="lazy"></div><div class="co"><h3>MeeCut</h3><small>Windows 10 et 11</small><ul><li>Tu effaces une phrase, elle disparaît de la vidéo.</li><li>D'une longue vidéo, il tire plusieurs Shorts qui suivent ton visage.</li><li>Tu passes en direct sur Twitch ou YouTube, avec tes scènes.</li></ul><a class="b" href="https://github.com/daysaminho/meecut/releases/latest/download/Installer-MeeCut.exe">Télécharger MeeCut</a></div></article>
+</div></section>
+<style>.la{background:var(--vi);overflow:hidden}.la .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;padding-block:84px}.la .x{display:grid;gap:18px;justify-items:start}.la .x>img{height:58px}.la p{font-size:18px;max-width:32em}.la .b{background:var(--bg)}.la .b:hover{background:#24242f}.la small{font-size:15px}.la figure{margin:0}.la figure img{width:clamp(620px,62vw,900px);max-width:none;border-radius:10px;box-shadow:0 0 0 6px var(--bg)}@media(max-width:860px){.la .w{grid-template-columns:minmax(0,1fr);gap:36px;padding-block:60px}}</style>
+<section class="la" id="mee"><div class="w"><div class="x"><img src="img/mee.svg" alt="" style="filter:brightness(0) invert(1)"><h2>Tous tes logiciels au même endroit</h2><p>Mee est un petit lanceur pour Windows. Tu ouvres MeeTunes, MeeTracks et MeeCut depuis la même fenêtre. S'il t'en manque un, tu l'installes d'un bouton.</p><a class="b" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger Mee</a><small>Windows 10 et 11, environ 105 Mo</small></div><figure><img src="img/launcher.webp" width="1500" height="941" alt="Le lanceur Mee avec MeeTunes, MeeTracks et MeeCut" loading="lazy"></figure></div></section>
+<style>.qu{padding:88px 0 96px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:44px}.qu>div{display:grid;gap:8px}details{background:var(--s);border-radius:8px;padding:0 22px}summary{cursor:pointer;font-weight:600;padding:18px 0}details p{color:var(--mu);padding-bottom:20px;max-width:66ch}@media(max-width:860px){.qu{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="w"><section class="qu" id="questions"><h2>Questions</h2><div>
+<details open><summary>C'est vraiment gratuit ?</summary><p>Oui, les trois logiciels et le lanceur sont gratuits.</p></details>
+<details><summary>Windows affiche un message bleu à l'installation ?</summary><p>C'est normal pour un logiciel récent d'un petit créateur. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».</p></details>
+<details><summary>Est-ce que je dois créer un compte ?</summary><p>Seulement pour MeeTunes, pour garder tes notes et retrouver tes amis. MeeTracks et MeeCut marchent sans compte.</p></details>
+<details><summary>Où vont mes vidéos ?</summary><p>Elles restent sur ton ordinateur. MeeCut n'envoie rien, sauf si tu passes en direct.</p></details>
+</div></section></div>
+</main>
+<style>footer{background:var(--s);padding:44px 0}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}footer p{color:var(--mu)}</style>
+<footer><div class="w"><p>Fait par Daysam.</p><a class="b n" href="https://daysam-sites.vercel.app">Voir ses autres projets</a></div></footer>
+<script>{
+const P=document.getElementById('piste'),T=P.parentElement,B=[...document.querySelectorAll('#cmd button:not(.p)')],pause=document.getElementById('pause'),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let n=0,joue=!calme,vu=true,survol=false,m=0;
+const va=i=>P.scrollTo({left:(i+B.length)%B.length*P.clientWidth,behavior:calme?'auto':'smooth'});
+const tourne=()=>joue&&vu&&!survol&&!document.hidden;
+const regle=()=>{clearTimeout(m);T.classList.remove('joue');T.classList.toggle('pause',!joue);pause.setAttribute('aria-label',joue?'Arrêter le défilement':'Relancer le défilement');if(tourne()){void T.offsetWidth;T.classList.add('joue');m=setTimeout(()=>va(n+1),6500)}};
+const montre=()=>B.forEach((b,i)=>b.setAttribute('aria-current',i===n));
+const stop=()=>{if(joue){joue=false;regle()}};
+P.addEventListener('scroll',()=>{const i=Math.round(P.scrollLeft/P.clientWidth);if(i!==n){n=i;montre();regle()}},{passive:true});
+B.forEach((b,i)=>b.addEventListener('click',()=>{stop();va(i)}));
+pause.addEventListener('click',()=>{joue=!joue;regle()});
+P.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();stop();va(n+d)}});
+P.addEventListener('touchstart',stop,{passive:true});P.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY))stop()},{passive:true});
+P.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))stop()});
+P.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'){survol=true;regle()}});P.addEventListener('pointerleave',()=>{if(survol){survol=false;regle()}});
+document.addEventListener('visibilitychange',regle);
+new IntersectionObserver(([e])=>{if(vu!==e.isIntersecting){vu=e.isIntersecting;regle()}},{threshold:.4}).observe(P);
+addEventListener('resize',()=>P.scrollTo({left:n*P.clientWidth,behavior:'instant'}));
+montre();regle();
+}</script>
+</body></html>

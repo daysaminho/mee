@@ -1,0 +1,10 @@
+{
+ "version": "1.1.0",
+ "socle": "1.1.0",
+ "fichier": "mee-1.1.0.gz",
+ "taille": 287249,
+ "sha256": "884d8888a3b33a79b7017bb9529844f32cf9554fbb533ccf2206e66a0a40aadb",
+ "nouveautes": [
+  "Mee se met à jour tout seul, sans réinstaller"
+ ]
+}

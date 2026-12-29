@@ -1,0 +1,7 @@
+{
+ "logiciels": [
+  { "id": "meetunes", "nom": "MeeTunes", "court": "Noter la musique", "phrase": "Note tes albums, débats et défie tes amis.", "type": "web", "web": "https://meetunes.vercel.app" },
+  { "id": "meetracks", "nom": "MeeTracks", "court": "Faire des sons", "phrase": "Enregistre ta voix et crée tes propres sons.", "type": "pc", "web": "https://meetracks.vercel.app", "depot": "meetracks", "installeur": "Installer-MeeTracks.exe", "cle": "MeeTracks", "exe": "MeeTracks.exe" },
+  { "id": "meecut", "nom": "MeeCut", "court": "Monter des vidéos", "phrase": "Filme, monte tes vidéos et passe en direct.", "type": "pc", "depot": "meecut", "installeur": "Installer-MeeCut.exe", "cle": "MeeCut", "exe": "MeeCut.exe", "seule": true }
+ ]
+}
