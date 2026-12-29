@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>Mee, les logiciels de Daysam</title>
+<html lang="fr"><head><meta charset="utf-8"><title>Mee : musique, sons et vidéos</title>
 <meta name="claude:search" content="Site vitrine des logiciels Mee : MeeTunes pour noter la musique, MeeTracks pour créer des sons, MeeCut pour monter des vidéos. En haut, une présentation qui tourne d'un logiciel à l'autre, avec leurs grands logos rose et violet sur fond noir. En dessous, les trois côte à côte, puis Mee, le lanceur qui les réunit sur PC.">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Noter la musique, faire tes sons, monter tes vidéos. Trois logiciels simples et gratuits."><link rel="icon" href="fonts/icon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-title" content="Mee"><meta name="application-name" content="Mee"><meta name="theme-color" content="#0B0B0F"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="img/icone-180.png"><meta property="og:title" content="Mee"><meta property="og:description" content="Note la musique, fais tes sons, monte tes vidéos. C'est gratuit."><meta property="og:type" content="website"><meta property="og:url" content="https://mee-logiciels.vercel.app/"><meta property="og:image" content="https://mee-logiciels.vercel.app/img/partage.png"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Noter la musique, faire tes sons, monter tes vidéos. Trois logiciels simples et gratuits."><link rel="icon" href="fonts/icon.svg">
 <style>
 @font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800}@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900}
 :root{color-scheme:dark;--bg:#0b0b0f;--s:#15151c;--s2:#1e1e27;--ink:#f4f4f8;--mu:#b4b4c4;--ro:#ff2d87;--vi:#8b5cf6;--cl:#ff79fb}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Sora,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(28px,4vw,46px)}h3{font-size:22px}p{margin:0}a{color:inherit}img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}.w{max-width:1240px;margin:0 auto;padding:0 24px}
-.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:6px;font:600 16px Sora,sans-serif;text-decoration:none;background:#d8186e;color:#fff;cursor:pointer}.b:hover{background:#f0247e}.b.n{background:var(--s2)}.b.n:hover{background:#2f2f3c}
+.b{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border:0;border-radius:6px;font:600 16px Sora,sans-serif;text-decoration:none;background:#d8186e;color:#fff;cursor:pointer}.b:hover{background:#f0247e}.b.n{background:var(--s2)}.b.n:hover{background:#2f2f3c}.b:disabled{background:var(--s2);color:var(--mu);cursor:default}
 .a{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
@@ -77,5 +77,10 @@ document.addEventListener('visibilitychange',regle);
 new IntersectionObserver(([e])=>{if(vu!==e.isIntersecting){vu=e.isIntersecting;regle()}},{threshold:.4}).observe(P);
 addEventListener('resize',()=>P.scrollTo({left:n*P.clientWidth,behavior:'instant'}));
 montre();regle();
+// lien direct : /meecut ouvre la présentation sur MeeCut
+const voulu=['meetunes','meetracks','meecut'].indexOf(new URLSearchParams(location.search).get('l'));
+if(voulu>0){n=voulu;joue=false;P.scrollTo({left:n*P.clientWidth,behavior:'instant'});montre();regle()}
+// un installateur pas encore publié : le bouton le dit, au lieu d'ouvrir une page d'erreur
+for(const d of ['meecut','mee'])fetch(`https://api.github.com/repos/daysaminho/${d}/releases/latest`).then(r=>{if(r.status===404)for(const a of document.querySelectorAll(`a[href*="daysaminho/${d}/releases"]`)){const b=document.createElement('button');b.type='button';b.className='b n';b.disabled=true;b.textContent='Bientôt disponible';a.replaceWith(b)}}).catch(()=>{});
 }</script>
 </body></html>
