@@ -1,0 +1,70 @@
+{
+ "signatures": [
+  {
+   "type": "installateur",
+   "app": "mee",
+   "plateforme": "windows",
+   "version": "1.2.0",
+   "socle": "1.2.0",
+   "fichier": "Installer-Mee.exe",
+   "sha256": "813d8b4ffaecf85aa7bb5c2823d0ecd0a6a5f147cfc0ac97b98a5b7e9aad3bcd",
+   "taille": 109542344,
+   "signature": "YqHo6PpNjnEGxuSvcDzmYgz89EU0yXO6P/ZJO/QB9ilJOIt2XY1K8wq72woa/Eot7kKIkSF+k9QKtSUWDSjqDw=="
+  },
+  {
+   "type": "installateur",
+   "app": "meecut",
+   "plateforme": "windows",
+   "version": "3.7.0",
+   "socle": "3.7.0",
+   "fichier": "Installer-MeeCut.exe",
+   "sha256": "f0a2261cf11b5d7f7396e648d62d3f447102c00e831f4bc5e14b5ad94e30d0be",
+   "taille": 141059158,
+   "signature": "K04fVmGGKcPYL+sr5sAMCpDDaT1OYYyl37GjZ9DPSV1k1st3q5IBA6FzHe7o8do2i4chULuEkUn6IQJGpkOcBQ=="
+  },
+  {
+   "type": "installateur",
+   "app": "meelive",
+   "plateforme": "windows",
+   "version": "1.1.0",
+   "socle": "1.1.0",
+   "fichier": "Installer-MeeLive.exe",
+   "sha256": "92afaaca29074ea8b9fe6f499f532a44b143720a9057e4b1da629d0a4f2aae0b",
+   "taille": 131172069,
+   "signature": "HEMhmEJSR/C6UwPLa/w8N6ShRadsCraAyx2/dinJqkBCuVchxx7Ptx7tC0xLBTA/JT+kZFUxCGOpe82WxVsVAA=="
+  },
+  {
+   "type": "installateur",
+   "app": "meephoto",
+   "plateforme": "windows",
+   "version": "1.2.0",
+   "socle": "1.2.0",
+   "fichier": "Installer-MeePhoto.exe",
+   "sha256": "3f70d1764ca110e6d9348493a53a8558345dd96a6c701819555ce7a186af1d67",
+   "taille": 181972247,
+   "signature": "3uN1y2I3Tp34dvxLPbAAbwpHS5cdxYQFKKQS7fig3eL9STZ3ty5jjhUHoZAW73DfPAMO0E5k+doUFL/qnvIhDw=="
+  },
+  {
+   "type": "installateur",
+   "app": "meetracks",
+   "plateforme": "windows",
+   "version": "1.0.0",
+   "socle": "1.0.0",
+   "fichier": "Installer-MeeTracks.exe",
+   "sha256": "c7ac0c26beb5aedd14773c56c23d22f054ee4a793aef3c20ad3df51e4d2eaa5d",
+   "taille": 108459487,
+   "signature": "2o2NHQCgNxQ6AfDkoDJtWsUAHjuCtx5D+EclZ27pysTBup58bjFjbons1ARztXnWScAz8o3aPGMBXhkmilN7AA=="
+  },
+  {
+   "type": "catalogue",
+   "app": "mee",
+   "plateforme": "tous",
+   "version": "1.2.0",
+   "socle": "1.0.0",
+   "fichier": "catalogue.json",
+   "sha256": "9d537e1651620e9f29e688b6aafa10d412ed07fbcd8e54ab9c76b4eff41987d4",
+   "taille": 2580,
+   "signature": "C95OSlfa8mvv2MGpGJJETn8FD2ZIicY6FWB3M+YYixiRWNo64KY0OdfrZLEwKteESHLHDAxUDGgc50MdhbxkBg=="
+  }
+ ]
+}

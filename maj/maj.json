@@ -1,10 +1,14 @@
 {
- "version": "1.1.2",
- "socle": "1.1.0",
- "fichier": "mee-1.1.2.gz",
- "taille": 432487,
- "sha256": "92b6bb5b8cde34bd2cccd941722026bfd5142a1a7be10f428ef025a752604054",
+ "type": "maj",
+ "app": "mee",
+ "plateforme": "windows",
+ "version": "1.2.0",
+ "socle": "1.2.0",
+ "fichier": "mee-1.2.0.gz",
+ "taille": 435239,
+ "sha256": "f0d77785fdea241ae58ceae07de8372d498769e92f5dc40f2480f07c902ef1a2",
  "nouveautes": [
-  "MeeLive arrive dans Mee : tes directs avec tes scènes, ton tchat et tes alertes"
- ]
+  "Mises à jour protégées : tout ce qui n'est pas signé par Mee est refusé"
+ ],
+ "signature": "AJrQ4DmrfsDv1ak/GHIwNv6xUGk6MHsvy3wu+zf9uQiUCS3+DHjZ327M+sWtlt3YJo60cMHBvfxAReHOrZ6uBw=="
 }
