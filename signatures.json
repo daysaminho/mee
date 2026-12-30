@@ -56,15 +56,26 @@
    "signature": "2o2NHQCgNxQ6AfDkoDJtWsUAHjuCtx5D+EclZ27pysTBup58bjFjbons1ARztXnWScAz8o3aPGMBXhkmilN7AA=="
   },
   {
+   "type": "installateur",
+   "app": "meefile",
+   "plateforme": "windows",
+   "version": "1.0.0",
+   "socle": "1.0.0",
+   "fichier": "Installer-MeeFile.exe",
+   "sha256": "fe0758a60f754e03d8d8ec6ea2d18847a93ec0b41a608b64b68d65cc32754207",
+   "taille": 180647241,
+   "signature": "djsA5KtGQCM/qUJ8aFVGl55odB45IvKDZbMuJOTkYbVMCfraZV/SMFBgNiukS6GLpIGEzvIhYgTgxvgWs+s1Ag=="
+  },
+  {
    "type": "catalogue",
    "app": "mee",
    "plateforme": "tous",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "socle": "1.0.0",
    "fichier": "catalogue.json",
-   "sha256": "9d537e1651620e9f29e688b6aafa10d412ed07fbcd8e54ab9c76b4eff41987d4",
-   "taille": 2580,
-   "signature": "C95OSlfa8mvv2MGpGJJETn8FD2ZIicY6FWB3M+YYixiRWNo64KY0OdfrZLEwKteESHLHDAxUDGgc50MdhbxkBg=="
+   "sha256": "1551821cf874df38328019ee427496d82aba187b73214b6c4de5db7926733b06",
+   "taille": 3832,
+   "signature": "ObK2hCQlfYlx/9Zriw/6vhCrLveEWwZmD/DTef9afDYYu51kxc6DfZdmlXoZ+14OEapb3h7w0VgB3jzsoEtNBg=="
   }
  ]
 }

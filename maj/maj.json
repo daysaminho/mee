@@ -2,13 +2,13 @@
  "type": "maj",
  "app": "mee",
  "plateforme": "windows",
- "version": "1.2.0",
+ "version": "1.2.1",
  "socle": "1.2.0",
- "fichier": "mee-1.2.0.gz",
- "taille": 435239,
- "sha256": "f0d77785fdea241ae58ceae07de8372d498769e92f5dc40f2480f07c902ef1a2",
+ "fichier": "mee-1.2.1.gz",
+ "taille": 477050,
+ "sha256": "ed3f1f9fbcba794b1074cbedc769d97d8739bdf01b49dab22ab354abb34ffab5",
  "nouveautes": [
-  "Mises à jour protégées : tout ce qui n'est pas signé par Mee est refusé"
+  "MeeFile arrive dans Mee : tout faire avec tes fichiers"
  ],
- "signature": "AJrQ4DmrfsDv1ak/GHIwNv6xUGk6MHsvy3wu+zf9uQiUCS3+DHjZ327M+sWtlt3YJo60cMHBvfxAReHOrZ6uBw=="
+ "signature": "ndnbqCWQn9ICPo/sXinq3RLkUJSk4KM2MMCMjV1rxgJ2tBYW/wypX7urQtD+DT5GeU9z3u8zYe8KN8hDxlA5Ag=="
 }
