@@ -16,7 +16,7 @@ h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.
 <header class="w nav"><a class="m" href="#haut"><img src="img/mee.svg" alt="">mee</a><a href="#dedans">Ce qu'il y a dedans</a><a href="#questions">Questions</a><a class="b n pc" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger</a></header>
 <main>
 <style>
-.ha{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:end;padding-block:44px 40px}.ha h1{font-size:clamp(36px,5.1vw,70px)}.ha div{display:grid;gap:18px;justify-items:start}.ha p{font-size:19px;max-width:30em}.ha small{font-size:15px;color:var(--mu)}
+.ha{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:end;padding-block:44px 40px}.ha h1{font-size:clamp(36px,5.1vw,70px)}.ha div{display:grid;gap:18px;justify-items:start}.ha p{font-size:19px;max-width:30em}.ha small{font-size:15px;color:var(--mu)}.ha .tel{font-size:17px;line-height:1.5;color:var(--ink);background:var(--s2);border-radius:8px;padding:14px 18px}.tel b{color:var(--cl);overflow-wrap:anywhere}
 .sc{background:linear-gradient(var(--bg) 50%,var(--vi) 50%)}
 .la{display:grid;grid-template:48px minmax(0,1fr)/290px minmax(0,1fr);height:clamp(520px,calc(100svh - 170px),690px);background:var(--bg);border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px #34343f,0 40px 90px -30px #000}
 .ti{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-left:20px;font:700 15px Unbounded}.ti img{height:17px}.ti button{margin-left:auto;width:52px;height:48px;border:0;background:none;color:var(--mu);cursor:pointer}.ti button:hover{color:#fff;background:var(--s2)}.ti svg{width:15px;fill:currentColor;display:block;margin:auto}.ti .j,.pause .ti .s{display:none}.pause .ti .j{display:block}
@@ -105,9 +105,12 @@ if(k>=0)choisit(k),addEventListener('load',()=>$(l).scrollIntoView({behavior:'in
 // la démo de MeeCut
 const D=[...$('di').children],F=[...$('fr').children];
 D.forEach((b,i)=>b.addEventListener('click',()=>{const r=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',r);F[i].classList.toggle('no-',r);const t=D.reduce((a,x)=>a+(x.getAttribute('aria-pressed')==='true'?0:+x.dataset.d),0);$('du').textContent='0:'+String(t).padStart(2,'0')}));
-// Mee est pour Windows : sur téléphone, on propose de s'envoyer le lien
+// Mee est pour Windows : sur téléphone, on dit d'ouvrir le site sur le PC
 if(/Android|iPhone|iPad/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform))){
- $('nt').textContent='Mee s\'installe sur un PC Windows. Envoie-toi le lien pour plus tard.';
- for(const a of document.querySelectorAll('.pc')){const b=document.createElement('button');b.type='button';b.className=a.className;b.textContent=a.closest('header')?'Garder le lien':'M\'envoyer le lien';b.onclick=async()=>{const u='https://mee-logiciels.vercel.app/';try{if(navigator.share)await navigator.share({title:'Mee',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Lien copié'}}catch{}};a.replaceWith(b)}}
+ $('nt').innerHTML='Mee s\'installe sur un PC Windows. Ouvre <b>mee-logiciels.vercel.app</b> sur ton PC pour le télécharger.';$('nt').className='tel';
+ const u='https://mee-logiciels.vercel.app/',H=document.querySelector('.ha .pc'),v=document.createElement('a');v.className='b';v.href='#dedans';v.textContent='Voir ce qu\'il y a dedans';H.replaceWith(v);v.before($('nt'));
+ document.querySelector('.fi h2').textContent='Ouvre ce site sur ton PC pour installer Mee';
+ for(const a of document.querySelectorAll('.pc')){const b=document.createElement('button');b.type='button';b.className=a.className;b.textContent=a.closest('header')?'Partager':'Partager le site';b.onclick=async()=>{try{if(navigator.share)await navigator.share({title:'Mee',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Lien copié'}}catch{}};a.replaceWith(b)}
+}
 }</script>
 </body></html>
