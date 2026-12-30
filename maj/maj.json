@@ -1,10 +1,10 @@
 {
- "version": "1.1.1",
+ "version": "1.1.2",
  "socle": "1.1.0",
- "fichier": "mee-1.1.1.gz",
- "taille": 380646,
- "sha256": "f8e0913a3291083e7c4b40713328efc3c4977629640a964e961a093c671c46b2",
+ "fichier": "mee-1.1.2.gz",
+ "taille": 432487,
+ "sha256": "92b6bb5b8cde34bd2cccd941722026bfd5142a1a7be10f428ef025a752604054",
  "nouveautes": [
-  "MeePhoto a son image dans Mee"
+  "MeeLive arrive dans Mee : tes directs avec tes scènes, ton tchat et tes alertes"
  ]
 }
