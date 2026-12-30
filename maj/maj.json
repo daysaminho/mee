@@ -1,10 +1,10 @@
 {
- "version": "1.1.0",
+ "version": "1.1.1",
  "socle": "1.1.0",
- "fichier": "mee-1.1.0.gz",
- "taille": 287249,
- "sha256": "884d8888a3b33a79b7017bb9529844f32cf9554fbb533ccf2206e66a0a40aadb",
+ "fichier": "mee-1.1.1.gz",
+ "taille": 380646,
+ "sha256": "f8e0913a3291083e7c4b40713328efc3c4977629640a964e961a093c671c46b2",
  "nouveautes": [
-  "Mee se met à jour tout seul, sans réinstaller"
+  "MeePhoto a son image dans Mee"
  ]
 }
