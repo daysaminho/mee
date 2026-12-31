@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Installer Mee sur Windows ou sur Mac</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B0B0F"><meta name="description" content="Comment installer Mee, étape par étape, avec des images. Sur Windows et sur Mac."><link rel="icon" href="fonts/icon.svg"><link rel="apple-touch-icon" href="img/icone-180.png">
+<style>
+@font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800}@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900}
+:root{color-scheme:dark;--bg:#0b0b0f;--s:#15151c;--s2:#1e1e27;--ink:#f4f4f8;--mu:#b4b4c4;--ro:#ff2d87;--vi:#8b5cf6;--cl:#ff79fb}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Sora,system-ui,sans-serif}
+h1,h2{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,58px)}h2{font-size:22px}p{margin:0}a{color:inherit}img{display:block;width:100%;height:auto}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}.w{max-width:1240px;margin:0 auto;padding:0 24px}
+.b{display:inline-flex;flex-direction:column;justify-content:center;min-height:50px;padding:8px 24px;border:0;border-radius:6px;font:600 16px/1.35 Sora,sans-serif;text-decoration:none;background:#d8186e;color:#fff;cursor:pointer}.b:hover{background:#f0247e}.b.n{background:var(--s2)}.b.n:hover{background:#2f2f3c}.b small{font-weight:400;font-size:14px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}.nav .m{display:flex;align-items:center;gap:11px;font:700 21px Unbounded;letter-spacing:-.03em;text-decoration:none}.nav .m img{height:23px;width:auto}
+.os{display:flex;gap:4px;background:var(--s);border-radius:8px;padding:4px}.os button{min-height:44px;padding:0 20px;border:0;border-radius:6px;background:none;color:var(--mu);font:600 16px Sora;cursor:pointer}.os button:hover{color:#fff}.os [aria-pressed=true]{background:#7440e6;color:#fff}
+.te{padding-block:40px 44px;display:grid;gap:20px;justify-items:start}.te>p{font-size:19px;max-width:36em}.ch{display:flex;flex-wrap:wrap;gap:10px}.di{color:var(--mu)}.di a,.lk{color:var(--cl);text-underline-offset:4px}
+.pq{background:var(--vi);color:#0b0b0f;padding:26px 0;font-weight:500}.pq p{max-width:44em}
+ol{list-style:none;margin:0;padding:56px 0 30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;counter-reset:e}li{counter-increment:e;display:grid;gap:14px;align-content:start}li img{border-radius:10px;background:var(--s2)}li h2{display:flex;gap:12px}li h2::before{content:counter(e);color:var(--ro)}li p{color:var(--mu)}
+.ap{margin:14px 0 80px;background:var(--s);border-radius:12px;padding:28px 32px;display:grid;gap:12px}.ap p{color:var(--mu);max-width:70ch}
+@media(max-width:860px){ol{grid-template-columns:minmax(0,1fr);max-width:560px;gap:44px}.te{padding-block:24px 36px}}
+</style></head><body>
+<header class="w nav"><a class="m" href="./"><img src="img/mee.svg" alt="">mee</a><div class="os" role="group" aria-label="Ton ordinateur"><button type="button" data-o="windows">Windows</button><button type="button" data-o="mac">Mac</button></div></header>
+<main>
+<section data-s="windows"><div class="w te"><h1>Installe Mee sur Windows</h1><p id="wt">Un message bleu va sûrement s'afficher. Voilà quoi faire.</p><a class="b" id="wd" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger Mee<small>Windows 10 et 11, environ 105 Mo</small></a></div>
+<div class="pq"><div class="w"><p>Windows prévient parce que Mee est récent et que son éditeur n'est pas encore reconnu par Microsoft. Fais ces étapes seulement si tu as téléchargé Mee sur ce site.</p></div></div>
+<div class="w"><ol>
+<li><img src="img/guide-win-1.webp" width="1260" height="840" alt="Le navigateur demande s'il faut conserver le fichier, le bouton Conserver est entouré"><h2>Garde le fichier</h2><p>Si ton navigateur hésite, clique sur « Conserver ». Il peut te le demander deux fois. S'il ne demande rien, passe à la suite et ouvre le fichier.</p></li>
+<li><img src="img/guide-win-2.webp" width="1260" height="840" alt="Le message bleu de Windows, le lien Informations complémentaires est entouré"><h2>Ouvre les détails</h2><p>Dans le message bleu, clique sur « Informations complémentaires ».</p></li>
+<li><img src="img/guide-win-3.webp" width="1260" height="840" alt="Le bouton Exécuter quand même est entouré"><h2>Lance l'installation</h2><p>Un nouveau bouton apparaît : « Exécuter quand même ». Clique dessus et suis l'installation.</p></li>
+</ol><div class="ap"><h2>Tu n'as pas « Exécuter quand même » ?</h2><p>Certains PC sous Windows 11 ont une protection plus stricte, le Contrôle intelligent des applications. Elle bloque les logiciels récents sans laisser le choix. Ne la désactive pas pour Mee. Tu peux déjà utiliser <a class="lk" href="https://meetracks.vercel.app">MeeTracks</a> et <a class="lk" href="https://meetunes.vercel.app">MeeTunes</a> dans ton navigateur.</p></div></div></section>
+
+<section data-s="mac" hidden><div class="w te"><h1>Installe Mee sur Mac</h1><p id="mt">Choisis ton Mac. Pour savoir lequel tu as : menu Pomme en haut à gauche, puis « À propos de ce Mac ».</p>
+<div class="ch" id="ch"><a class="b" data-p="arm" href="https://github.com/daysaminho/mee/releases/download/mac/Mee-mac-apple.dmg">Mac avec puce Apple<small>M1, M2, M3 et suivants</small></a><a class="b n" data-p="x86" href="https://github.com/daysaminho/mee/releases/download/mac/Mee-mac-intel.dmg">Mac avec puce Intel<small>La plupart des Mac d'avant 2020</small></a></div><p class="di" id="md">macOS 13 ou plus récent. C'est une version d'essai : si quelque chose bloque, dis-le à Daysam.</p></div>
+<div class="pq"><div class="w"><p>Ton Mac prévient parce que Mee est récent et n'est pas encore validé par Apple. Fais ces étapes seulement si tu as téléchargé Mee sur ce site.</p></div></div>
+<div class="w"><ol>
+<li><img src="img/guide-mac-1.webp" width="1260" height="840" alt="Une flèche va de l'icône Mee vers le dossier Applications"><h2>Glisse Mee dans Applications</h2><p>Ouvre le fichier téléchargé, puis glisse l'icône sur le dossier. Ouvre ensuite Mee depuis tes applications.</p></li>
+<li><img src="img/guide-mac-2.webp" width="1260" height="840" alt="Le message du Mac, le bouton Terminé est entouré"><h2>Clique sur « Terminé »</h2><p>Ton Mac bloque Mee la première fois. Ne clique pas sur « Placer dans la corbeille ».</p></li>
+<li><img src="img/guide-mac-3.webp" width="1260" height="840" alt="Dans les réglages, le bouton Ouvrir quand même est entouré"><h2>Clique sur « Ouvrir quand même »</h2><p>Menu Pomme, « Réglages Système », « Confidentialité et sécurité », puis descends jusqu'à « Sécurité ». Confirme avec ton mot de passe ou ton empreinte.</p></li>
+</ol><div class="ap"><h2>Et après ?</h2><p>C'est à faire une seule fois. MeeCut, MeePhoto et les autres s'installent ensuite depuis Mee, sans ce message. Ton Mac te demandera seulement l'accès au micro, à la caméra ou à l'écran quand tu t'en sers.</p></div></div></section>
+</main>
+<script>{
+const PRET_MAC=false; // passe à true quand les fichiers Mac sont en téléchargement
+const $=i=>document.getElementById(i),q=new URLSearchParams(location.search),UA=navigator.userAgent,tel=/Android|iPhone|iPad/.test(UA)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)),B=[...document.querySelectorAll('.os button')];
+const va=o=>{for(const s of document.querySelectorAll('[data-s]'))s.hidden=s.dataset.s!==o;for(const b of B)b.setAttribute('aria-pressed',b.dataset.o===o);document.title=`Installer Mee sur ${o==='mac'?'Mac':'Windows'}`};
+const o0=q.get('os')==='mac'||(!q.get('os')&&/Mac/.test(UA))?'mac':'windows';va(o0);for(const b of B)b.onclick=()=>{va(b.dataset.o);history.replaceState(0,'','?os='+b.dataset.o)};
+if(!PRET_MAC){$('ch').hidden=true;$('mt').textContent='La version Mac arrive bientôt. Voilà déjà comment ça se passera.'}
+if(tel){$('wt').textContent='Ouvre mee-logiciels.vercel.app sur ton ordinateur pour télécharger Mee.';$('wd').hidden=$('ch').hidden=true;if(PRET_MAC)$('mt').textContent=$('wt').textContent}
+// arrivé depuis le bouton « Télécharger » : le téléchargement part tout seul, une seule fois
+if(q.has('go')&&o0==='windows'&&!tel){history.replaceState(0,'','?os=windows');$('wt').textContent='Le téléchargement a commencé. Un message bleu va sûrement s\'afficher, voilà quoi faire.';$('wd').className='b n';$('wd').firstChild.data='Relancer le téléchargement';setTimeout(()=>{location.href=$('wd').href},700)}
+for(const a of document.querySelectorAll('#ch a'))a.addEventListener('click',()=>{$('mt').textContent='Le téléchargement a commencé. Suis les étapes juste en dessous.'});
+// certains navigateurs disent quelle puce a le Mac
+navigator.userAgentData?.getHighEntropyValues?.(['architecture']).then(r=>{if(!/Mac/.test(UA))return;for(const a of document.querySelectorAll('#ch a')){const c=a.dataset.p===r.architecture;a.className=c?'b':'b n';if(c)a.querySelector('small').append(' (le tien)')}}).catch(()=>{});
+}</script>
+</body></html>

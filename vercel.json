@@ -1,4 +1,15 @@
-{ "redirects": [
-  { "source": "/:l(meetunes|meetracks|meecut|meelive|meephoto|meefile)", "destination": "/?l=:l", "permanent": false },
-  { "source": "/:l(meetunes|meetracks|meecut|meelive|meephoto|meefile)/", "destination": "/?l=:l", "permanent": false }
-] }
+{
+ "redirects": [
+  {
+   "source": "/:l(meetunes|meetracks|meecut|meelive|meephoto|meefile)",
+   "destination": "/?l=:l",
+   "permanent": false
+  },
+  {
+   "source": "/:l(meetunes|meetracks|meecut|meelive|meephoto|meefile)/",
+   "destination": "/?l=:l",
+   "permanent": false
+  }
+ ],
+ "cleanUrls": true
+}

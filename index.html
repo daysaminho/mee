@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>Mee : vidéos, images, sons et fichiers dans une appli</title>
-<meta name="claude:search" content="Site de Mee, l'appli Windows gratuite qui réunit MeeTunes, MeeTracks, MeeCut, MeeLive, MeePhoto et MeeFile. En haut, le lanceur lui-même, cliquable. En dessous, chaque logiciel expliqué, avec une petite démo du montage par le texte de MeeCut. Fond noir, rose et violet.">
+<meta name="claude:search" content="Site de Mee, l'appli gratuite pour Windows et Mac qui réunit MeeTunes, MeeTracks, MeeCut, MeeLive, MeePhoto et MeeFile. En haut, le lanceur lui-même, cliquable. En dessous, chaque logiciel expliqué, avec une petite démo du montage par le texte de MeeCut. Fond noir, rose et violet.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="apple-mobile-web-app-title" content="Mee"><meta name="application-name" content="Mee"><meta name="theme-color" content="#0B0B0F"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="img/icone-180.png"><meta property="og:title" content="Mee"><meta property="og:description" content="Monte tes vidéos, crée tes images, fais tes sons et transforme tes fichiers. Une seule appli, gratuite."><meta property="og:type" content="website"><meta property="og:url" content="https://mee-logiciels.vercel.app/"><meta property="og:image" content="https://mee-logiciels.vercel.app/img/partage.png"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Mee réunit six logiciels simples et gratuits : vidéos, directs, images, sons, musique et fichiers."><link rel="icon" href="fonts/icon.svg">
 <style>
 @font-face{font-family:Sora;src:url(fonts/sora.woff2) format("woff2");font-weight:100 800}@font-face{font-family:Unbounded;src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900}
@@ -13,7 +13,7 @@ h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <style>.nav{display:flex;align-items:center;gap:26px;height:68px}.nav .m{display:flex;align-items:center;gap:11px;font:700 21px Unbounded;letter-spacing:-.03em;text-decoration:none;margin-right:auto}.nav .m img{height:23px}.nav a:not(.b,.m){text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}.nav a:not(.b,.m):hover{color:var(--cl)}.nav .b{min-height:44px;padding:0 18px}@media(max-width:620px){.nav a:not(.b,.m){display:none}}</style>
-<header class="w nav"><a class="m" href="#haut"><img src="img/mee.svg" alt="">mee</a><a href="#dedans">Ce qu'il y a dedans</a><a href="#questions">Questions</a><a class="b n pc" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger</a></header>
+<header class="w nav"><a class="m" href="#haut"><img src="img/mee.svg" alt="">mee</a><a href="#dedans">Ce qu'il y a dedans</a><a href="#questions">Questions</a><a class="b n pc" href="installer?os=windows&go">Télécharger</a></header>
 <main>
 <style>
 .ha{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px 56px;align-items:end;padding-block:44px 40px}.ha h1{font-size:clamp(36px,5.1vw,70px)}.ha div{display:grid;gap:18px;justify-items:start}.ha p{font-size:19px;max-width:30em}.ha small{font-size:15px;color:var(--mu)}.ha .tel{font-size:17px;line-height:1.5;color:var(--ink);background:var(--s2);border-radius:8px;padding:14px 18px}.tel b{color:var(--cl);overflow-wrap:anywhere}
@@ -33,7 +33,7 @@ h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.
 @media(max-width:620px){.la{height:660px}.ra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.ra button{min-height:78px}.ra strong{font-size:clamp(11px,3.4vw,14px)}.sn .b{padding:0 18px}}
 </style>
 <section id="haut" aria-label="Mee">
-<div class="w ha"><h1>Tout pour créer, dans une seule appli</h1><div><p>Monte tes vidéos, passe en direct, crée tes images, fais tes sons et transforme tes fichiers. Mee réunit tout, et c'est gratuit.</p><a class="b pc" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger Mee</a><small id="nt">Windows 10 et 11, environ 105 Mo</small></div></div>
+<div class="w ha"><h1>Tout pour créer, dans une seule appli</h1><div><p>Monte tes vidéos, passe en direct, crée tes images, fais tes sons et transforme tes fichiers. Mee réunit tout, et c'est gratuit.</p><a class="b pc" href="installer?os=windows&go">Télécharger Mee</a><small id="nt">Windows 10 et 11, environ 105 Mo. <a class="lk" href="installer?os=mac">Tu es sur Mac ?</a></small></div></div>
 <div class="sc"><div class="w"><div class="la" id="la">
 <div class="ti"><img src="img/mee.svg" alt="">mee<button type="button" id="pause" aria-label="Arrêter le défilement"><svg class="s" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg><svg class="j" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 1.500v17L18 10z"/></svg></button></div>
 <div class="ra" id="ra" role="tablist" aria-label="Les logiciels dans Mee">
@@ -84,13 +84,13 @@ h1,h2,h3{font-family:Unbounded,Sora,sans-serif;font-weight:800;letter-spacing:-.
 <style>.qu{padding:88px 0 96px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:44px}.qu>div{display:grid;gap:8px}details{background:var(--s);border-radius:8px;padding:0 22px}summary{cursor:pointer;font-weight:600;padding:18px 0}details p{color:var(--mu);padding-bottom:20px;max-width:66ch}@media(max-width:860px){.qu{grid-template-columns:minmax(0,1fr)}}</style>
 <div class="w"><section class="qu" id="questions"><h2>Questions</h2><div>
 <details open><summary>C'est vraiment gratuit ?</summary><p>Oui, Mee et les six logiciels sont gratuits.</p></details>
-<details><summary>Windows affiche un message bleu à l'installation ?</summary><p>C'est normal pour un logiciel récent d'un petit créateur. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ».</p></details>
-<details><summary>Et sur téléphone ou sur Mac ?</summary><p>Mee, MeeCut, MeeLive, MeePhoto et MeeFile marchent seulement sur Windows. <a class="lk" href="https://meetunes.vercel.app">MeeTunes</a> et <a class="lk" href="https://meetracks.vercel.app">MeeTracks</a> s'ouvrent dans le navigateur.</p></details>
+<details><summary>Un message d'alerte s'affiche à l'installation ?</summary><p>Windows et Mac préviennent quand un logiciel est récent et que son créateur n'est pas encore reconnu. <a class="lk" href="installer">Regarde les étapes en images</a>.</p></details>
+<details><summary>Et sur Mac ou sur téléphone ?</summary><p><span id="fm">La version Mac arrive bientôt. Sur téléphone</span>, <a class="lk" href="https://meetunes.vercel.app">MeeTunes</a> et <a class="lk" href="https://meetracks.vercel.app">MeeTracks</a> s'ouvrent dans le navigateur.</p></details>
 <details><summary>Est-ce que je dois créer un compte ?</summary><p>Seulement pour MeeTunes, pour garder tes notes et retrouver tes amis. Les autres marchent sans compte.</p></details>
 <details><summary>Où vont mes vidéos, mes photos et mes papiers ?</summary><p>Elles restent sur ton ordinateur. Rien n'est envoyé, sauf ton image et ton son quand tu passes en direct avec MeeLive.</p></details>
-<details><summary>Je peux prendre un seul logiciel, sans Mee ?</summary><p>Oui : <a class="lk" href="https://github.com/daysaminho/meecut/releases/latest/download/Installer-MeeCut.exe">MeeCut</a>, <a class="lk" href="https://github.com/daysaminho/meephoto/releases/latest/download/Installer-MeePhoto.exe">MeePhoto</a>, <a class="lk" href="https://github.com/daysaminho/meefile/releases/latest/download/Installer-MeeFile.exe">MeeFile</a><span id="ld" hidden>, <a class="lk" href="https://github.com/daysaminho/meelive/releases/latest/download/Installer-MeeLive.exe">MeeLive</a></span> et <a class="lk" href="https://meetracks.vercel.app">MeeTracks</a> s'installent aussi à part.</p></details>
+<details><summary>Je peux prendre un seul logiciel, sans Mee ?</summary><p>Oui, sur Windows : <a class="lk" href="https://github.com/daysaminho/meecut/releases/latest/download/Installer-MeeCut.exe">MeeCut</a>, <a class="lk" href="https://github.com/daysaminho/meephoto/releases/latest/download/Installer-MeePhoto.exe">MeePhoto</a>, <a class="lk" href="https://github.com/daysaminho/meefile/releases/latest/download/Installer-MeeFile.exe">MeeFile</a><span id="ld" hidden>, <a class="lk" href="https://github.com/daysaminho/meelive/releases/latest/download/Installer-MeeLive.exe">MeeLive</a></span> et <a class="lk" href="https://meetracks.vercel.app">MeeTracks</a> s'installent aussi à part.</p></details>
 </div></section></div>
-<section class="fi"><div class="w"><h2>Installe Mee, le reste est dedans</h2><a class="b pc" href="https://github.com/daysaminho/mee/releases/latest/download/Installer-Mee.exe">Télécharger Mee</a></div></section>
+<section class="fi"><div class="w"><h2>Installe Mee, le reste est dedans</h2><a class="b pc" href="installer?os=windows&go">Télécharger Mee</a></div></section>
 </main>
 <style>footer{background:var(--s);padding:44px 0}footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}footer p{color:var(--mu)}</style>
 <footer><div class="w"><p>Fait par Daysam.</p><a class="b n" href="https://daysam-sites.vercel.app">Voir ses autres projets</a></div></footer>
@@ -114,11 +114,15 @@ const D=[...$('di').children],F=[...$('fr').children];
 D.forEach((b,i)=>b.addEventListener('click',()=>{const r=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',r);F[i].classList.toggle('no-',r);const t=D.reduce((a,x)=>a+(x.getAttribute('aria-pressed')==='true'?0:+x.dataset.d),0);$('du').textContent='0:'+String(t).padStart(2,'0')}));
 // le lien de MeeLive apparaît quand son installateur est en téléchargement
 fetch('https://api.github.com/repos/daysaminho/meelive/releases/latest').then(r=>{$('ld').hidden=!r.ok}).catch(()=>{});
-// Mee est pour Windows : sur téléphone, on dit d'ouvrir le site sur le PC
+// sur Mac, le bouton mène au choix de la puce
+const PRET_MAC=false; // les fichiers Mac sont-ils en téléchargement ?
+if(PRET_MAC)$('fm').innerHTML='Mee marche sur Mac, avec macOS 13 ou plus récent : <a class="lk" href="installer?os=mac">installer Mee sur Mac</a>. Sur téléphone';
+if(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints<2){for(const a of document.querySelectorAll('.pc'))a.href='installer?os=mac';$('nt').innerHTML=(PRET_MAC?'macOS 13 et plus récent, puce Apple ou Intel. ':'La version Mac arrive bientôt. ')+'<a class="lk" href="installer?os=windows">Tu es sur Windows ?</a>'}
+// Mee est pour les ordinateurs : sur téléphone, on dit d'ouvrir le site dessus
 if(/Android|iPhone|iPad/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform))){
- $('nt').innerHTML='Mee s\'installe sur un PC Windows. Ouvre <b>mee-logiciels.vercel.app</b> sur ton PC pour le télécharger.';$('nt').className='tel';
+ $('nt').innerHTML='Mee s\'installe sur un ordinateur. Ouvre <b>mee-logiciels.vercel.app</b> dessus pour le télécharger.';$('nt').className='tel';
  const u='https://mee-logiciels.vercel.app/',H=document.querySelector('.ha .pc'),v=document.createElement('a');v.className='b';v.href='#dedans';v.textContent='Voir ce qu\'il y a dedans';H.replaceWith(v);v.before($('nt'));
- document.querySelector('.fi h2').textContent='Ouvre ce site sur ton PC pour installer Mee';
+ document.querySelector('.fi h2').textContent='Ouvre ce site sur ton ordi pour installer Mee';
  for(const a of document.querySelectorAll('.pc')){const b=document.createElement('button');b.type='button';b.className=a.className;b.textContent=a.closest('header')?'Partager':'Partager le site';b.onclick=async()=>{try{if(navigator.share)await navigator.share({title:'Mee',url:u});else{await navigator.clipboard.writeText(u);b.textContent='Lien copié'}}catch{}};a.replaceWith(b)}
 }
 }</script>
