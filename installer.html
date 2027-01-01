@@ -36,7 +36,7 @@ ol{list-style:none;margin:0;padding:56px 0 30px;display:grid;grid-template-colum
 </ol><div class="ap"><h2>Et après ?</h2><p>C'est à faire une seule fois. MeeCut, MeePhoto et les autres s'installent ensuite depuis Mee, sans ce message. Ton Mac te demandera seulement l'accès au micro, à la caméra ou à l'écran quand tu t'en sers.</p></div></div></section>
 </main>
 <script>{
-const PRET_MAC=false; // passe à true quand les fichiers Mac sont en téléchargement
+const PRET_MAC=true; // passe à true quand les fichiers Mac sont en téléchargement
 const $=i=>document.getElementById(i),q=new URLSearchParams(location.search),UA=navigator.userAgent,tel=/Android|iPhone|iPad/.test(UA)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform)),B=[...document.querySelectorAll('.os button')];
 const va=o=>{for(const s of document.querySelectorAll('[data-s]'))s.hidden=s.dataset.s!==o;for(const b of B)b.setAttribute('aria-pressed',b.dataset.o===o);document.title=`Installer Mee sur ${o==='mac'?'Mac':'Windows'}`};
 const o0=q.get('os')==='mac'||(!q.get('os')&&/Mac/.test(UA))?'mac':'windows';va(o0);for(const b of B)b.onclick=()=>{va(b.dataset.o);history.replaceState(0,'','?os='+b.dataset.o)};

@@ -115,7 +115,7 @@ D.forEach((b,i)=>b.addEventListener('click',()=>{const r=b.getAttribute('aria-pr
 // le lien de MeeLive apparaît quand son installateur est en téléchargement
 fetch('https://api.github.com/repos/daysaminho/meelive/releases/latest').then(r=>{$('ld').hidden=!r.ok}).catch(()=>{});
 // sur Mac, le bouton mène au choix de la puce
-const PRET_MAC=false; // les fichiers Mac sont-ils en téléchargement ?
+const PRET_MAC=true; // les fichiers Mac sont-ils en téléchargement ?
 if(PRET_MAC)$('fm').innerHTML='Mee marche sur Mac, avec macOS 13 ou plus récent : <a class="lk" href="installer?os=mac">installer Mee sur Mac</a>. Sur téléphone';
 if(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints<2){for(const a of document.querySelectorAll('.pc'))a.href='installer?os=mac';$('nt').innerHTML=(PRET_MAC?'macOS 13 et plus récent, puce Apple ou Intel. ':'La version Mac arrive bientôt. ')+'<a class="lk" href="installer?os=windows">Tu es sur Windows ?</a>'}
 // Mee est pour les ordinateurs : sur téléphone, on dit d'ouvrir le site dessus
