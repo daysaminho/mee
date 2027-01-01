@@ -76,6 +76,116 @@
    "sha256": "1551821cf874df38328019ee427496d82aba187b73214b6c4de5db7926733b06",
    "taille": 3832,
    "signature": "ObK2hCQlfYlx/9Zriw/6vhCrLveEWwZmD/DTef9afDYYu51kxc6DfZdmlXoZ+14OEapb3h7w0VgB3jzsoEtNBg=="
+  },
+  {
+   "type": "installateur",
+   "app": "meecut",
+   "plateforme": "mac",
+   "version": "3.8.0",
+   "socle": "3.8.0",
+   "fichier": "MeeCut-mac-apple.zip",
+   "sha256": "dd92fe6fce743d2b3e081c8bc3ca23221ddf6b470cb99b6c90a009127587759b",
+   "signature": "axNfxWe2uOIDyj5sjQciY9zubeyjA4kDgCB9ScVDs4S+dy/O135h9yOhZrldb9O8nVtie1KOiBQeOtBauwZ3Bw==",
+   "taille": 155301965
+  },
+  {
+   "type": "installateur",
+   "app": "meefile",
+   "plateforme": "mac",
+   "version": "1.1.0",
+   "socle": "1.1.0",
+   "fichier": "MeeFile-mac-apple.zip",
+   "sha256": "e9b16e378c915b43f1a0b5edef3ea969c7dcdf805a80240b00d0e9b4b2e97489",
+   "signature": "DOEGzjNCfpFOcrowIZu+p8u173HCFx1euGnVBAFBMC+fAIpG7Cpt7ahfEse+8Tu2wqAjc4nUxgXluCGyu6ADCQ==",
+   "taille": 198412970
+  },
+  {
+   "type": "installateur",
+   "app": "meelive",
+   "plateforme": "mac",
+   "version": "1.2.0",
+   "socle": "1.2.0",
+   "fichier": "MeeLive-mac-apple.zip",
+   "sha256": "726e40dd56a7788a4878e4520b4e60b9d553c60ab78d636c989b10af4b0a217f",
+   "signature": "NTfZv28BKDRDOMwAnCRHfCNXoWEadG8b/sCU8kzPC0B1io+PKQbZY5ii/Mvl10Px7+vZse9spVc8+PCqTi0EDw==",
+   "taille": 138077633
+  },
+  {
+   "type": "installateur",
+   "app": "meephoto",
+   "plateforme": "mac",
+   "version": "1.3.0",
+   "socle": "1.3.0",
+   "fichier": "MeePhoto-mac-apple.zip",
+   "sha256": "ba9b68b2825781ac803479584742ac0b67f651cc1c9f810131cf895114e91298",
+   "signature": "PYih1ZIokrwVGFDBbzsmqszyhMYQJda+kJMmvyDaZq9dliUzZi9pWbfw0UXjmHmbT7IWS2FfA9Jk+Q3E8qn/Cg==",
+   "taille": 193980698
+  },
+  {
+   "type": "installateur",
+   "app": "meetracks",
+   "plateforme": "mac",
+   "version": "1.1.0",
+   "socle": "1.1.0",
+   "fichier": "MeeTracks-mac-apple.zip",
+   "sha256": "d99208e76e6e6ec3320ec0a2486b34a5f5c86a23b89b7733e19280d77ec4f789",
+   "signature": "k54y0mynUe5bEJSlxh2Ajoj/sA4xsqSfvqpAi2vE/IS2t0x2OQQE/WVnpQI8Tf2lIppFX6n8goXkF4ELvOEeAw==",
+   "taille": 118603995
+  },
+  {
+   "type": "installateur",
+   "app": "meecut",
+   "plateforme": "mac",
+   "version": "3.8.0",
+   "socle": "3.8.0",
+   "fichier": "MeeCut-mac-intel.zip",
+   "sha256": "bb0b94cefddc08a6612dbe2eca9099a4509a3102f5ddf14bf29a490b227ba42a",
+   "signature": "Y/xGYGb/p/GHZ9VxWUg+iPhIf8JUB2EE1w36Uu6IXqa5OQ7ENs6L7VHsRPT9tHAjh971IU8o8ckwyXCao9CSDA==",
+   "taille": 169524013
+  },
+  {
+   "type": "installateur",
+   "app": "meefile",
+   "plateforme": "mac",
+   "version": "1.1.0",
+   "socle": "1.1.0",
+   "fichier": "MeeFile-mac-intel.zip",
+   "sha256": "3222b3630197eea04e5550b29289c37cbc0c59eeb634cc0b44d0e73586efb524",
+   "signature": "RJD8t0+4ogQa2MsqjbIXuJuE/qyacgrIqkBqwvTwcf9P1rxQvMR4pxRsR7JAMiJuaynrf/1V52FCY+uInV/fAA==",
+   "taille": 212635009
+  },
+  {
+   "type": "installateur",
+   "app": "meelive",
+   "plateforme": "mac",
+   "version": "1.2.0",
+   "socle": "1.2.0",
+   "fichier": "MeeLive-mac-intel.zip",
+   "sha256": "fcc945509719899db4498d04fbf776042804d3e43b339351ad722273e662ae71",
+   "signature": "Mubq0llFa7NzFhX/a942uISgEcsyfgNlVZfVtPeSZMEi2jldF9QdbdyPK8g3LZLmEovEHzzr34IJs0Qb343JDQ==",
+   "taille": 150963302
+  },
+  {
+   "type": "installateur",
+   "app": "meephoto",
+   "plateforme": "mac",
+   "version": "1.3.0",
+   "socle": "1.3.0",
+   "fichier": "MeePhoto-mac-intel.zip",
+   "sha256": "7eb95135ed91605969d0105e7960a3fd60b402d7db3b8750fc4d94cf78abd9f1",
+   "signature": "50Q7Pgt55uIYJ1LZQcYEq0KGH1x69SfKltS+rfq9rebVSrb3r1FcKG6N37fl5Ob18maBjCCkqc56Rmdz2vCyBw==",
+   "taille": 200126654
+  },
+  {
+   "type": "installateur",
+   "app": "meetracks",
+   "plateforme": "mac",
+   "version": "1.1.0",
+   "socle": "1.1.0",
+   "fichier": "MeeTracks-mac-intel.zip",
+   "sha256": "0971deb180c4389ebea5559590dbaf9b23924a22d12fbf452a2e2aa860f4f0e5",
+   "signature": "+jIjM4QB4kw/sOu8XBl4pQJlSku3vXktRfdUETwRQFXhs0q5DxNDO3G+HheYzhp0FJpKqGGBRe7uXABF2VYQAA==",
+   "taille": 124749961
   }
  ]
 }
